@@ -1,0 +1,8 @@
+
+Nov 27 21:10:01 ubuntu sshd: Failed password for vivek from 192.168.1.20 port 4321 ssh2
+Nov 27 21:10:05 ubuntu sshd: Failed password for vivek from 192.168.1.20 port 4322 ssh2
+Nov 27 21:10:08 ubuntu sshd: Failed password for vivek from 192.168.1.20 port 4323 ssh2
+Nov 27 21:11:01 ubuntu sshd: Accepted password for user1 from 192.168.1.30 port 5000 ssh2
+Nov 27 21:12:01 ubuntu sshd: Failed password for admin from 10.0.0.15 port 6000 ssh2
+Nov 27 21:12:04 ubuntu sshd: Failed password for admin from 10.0.0.15 port 6001 ssh2
+Nov 27 21:13:01 ubuntu sshd: Accepted password for user2 from 192.168.1.40 port 7000 ssh2
